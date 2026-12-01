@@ -1,0 +1,6 @@
+{
+  "name": "ZAYRO — Wear Your Identity",
+  "description": "Premium Graphic Crewneck Sweatshirts for Men — Bangladesh Winter Streetwear Collection by ZAYRO.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
